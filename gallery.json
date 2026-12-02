@@ -1,0 +1,10 @@
+[
+  {
+    "id": "saas-invoice-aud-gst-ledger",
+    "title": "Ledgerline — GST-Aware Invoicing & BAS App for Australian Small Business",
+    "category": "saas",
+    "stack": "static-html",
+    "score": 8,
+    "preview": "t/saas-invoice-aud-gst-ledger/index.html"
+  }
+]
