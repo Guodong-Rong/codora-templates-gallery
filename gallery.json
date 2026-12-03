@@ -62,5 +62,13 @@
     "stack": "vite-ts-gsap",
     "score": 8,
     "preview": "t/quillfold-independent-newsletter-publishing-saas/index.html"
+  },
+  {
+    "id": "cutbench-supply-cut-to-length-metal-shop",
+    "title": "Cutbench Supply — Cut-to-Size Steel and Aluminium Shop with a 3D Cutting Bench",
+    "category": "e-commerce",
+    "stack": "vite-ts-three",
+    "score": 8,
+    "preview": "t/cutbench-supply-cut-to-length-metal-shop/index.html"
   }
 ]
