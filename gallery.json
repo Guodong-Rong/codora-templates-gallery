@@ -30,5 +30,13 @@
     "stack": "vite-react-three",
     "score": 8,
     "preview": "t/kestrel-row-swiss-boutique-hotel-stack/index.html"
+  },
+  {
+    "id": "lowtide-brewing-taproom-tank-hall-terminal",
+    "title": "Lowtide Brewing — Taproom Terminal, 3D Tank Hall and Table Booking",
+    "category": "hospitality",
+    "stack": "vite-ts-three",
+    "score": 8,
+    "preview": "t/lowtide-brewing-taproom-tank-hall-terminal/index.html"
   }
 ]
