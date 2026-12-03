@@ -14,5 +14,13 @@
     "stack": "vite-ts-gsap",
     "score": 8,
     "preview": "t/jarrah-and-pike-realty-open-home-ledger/index.html"
+  },
+  {
+    "id": "torquebyte-mobile-mechanic-diagnostic-console",
+    "title": "Torquebyte Mobile Mechanics — 3D Diagnostic Console & Rego Quote",
+    "category": "small-business",
+    "stack": "vite-react-three",
+    "score": 8,
+    "preview": "t/torquebyte-mobile-mechanic-diagnostic-console/index.html"
   }
 ]
