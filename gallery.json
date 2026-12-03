@@ -22,5 +22,13 @@
     "stack": "vite-react-three",
     "score": 8,
     "preview": "t/torquebyte-mobile-mechanic-diagnostic-console/index.html"
+  },
+  {
+    "id": "kestrel-row-swiss-boutique-hotel-stack",
+    "title": "Kestrel Row Hotel: Swiss-Grid Boutique Stay & 3D Floor Explorer",
+    "category": "hospitality",
+    "stack": "vite-react-three",
+    "score": 8,
+    "preview": "t/kestrel-row-swiss-boutique-hotel-stack/index.html"
   }
 ]
