@@ -54,5 +54,13 @@
     "stack": "vite-react-tailwind",
     "score": 8,
     "preview": "t/pipkin-and-fig-sticker-sheet-illustration-portfolio/index.html"
+  },
+  {
+    "id": "quillfold-independent-newsletter-publishing-saas",
+    "title": "Quillfold — Publishing Platform for Independent Newsletter Writers",
+    "category": "saas",
+    "stack": "vite-ts-gsap",
+    "score": 8,
+    "preview": "t/quillfold-independent-newsletter-publishing-saas/index.html"
   }
 ]
