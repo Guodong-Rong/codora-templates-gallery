@@ -1,13 +1,5 @@
 [
   {
-    "id": "kestrel-row-swiss-boutique-hotel-stack",
-    "title": "Kestrel Row Hotel: Swiss-Grid Boutique Stay & 3D Floor Explorer",
-    "category": "hospitality",
-    "stack": "vite-react-three",
-    "score": 8,
-    "preview": "t/kestrel-row-swiss-boutique-hotel-stack/index.html"
-  },
-  {
     "id": "lowtide-brewing-taproom-tank-hall-terminal",
     "title": "Lowtide Brewing — Taproom Terminal, 3D Tank Hall and Table Booking",
     "category": "hospitality",
