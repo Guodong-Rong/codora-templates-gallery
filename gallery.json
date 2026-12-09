@@ -1,13 +1,5 @@
 [
   {
-    "id": "jarrah-and-pike-realty-open-home-ledger",
-    "title": "Jarrah & Pike Realty — Retro Open-Home Ledger",
-    "category": "real-estate",
-    "stack": "vite-ts-gsap",
-    "score": 8,
-    "preview": "t/jarrah-and-pike-realty-open-home-ledger/index.html"
-  },
-  {
     "id": "torquebyte-mobile-mechanic-diagnostic-console",
     "title": "Torquebyte Mobile Mechanics — 3D Diagnostic Console & Rego Quote",
     "category": "small-business",
