@@ -1,13 +1,5 @@
 [
   {
-    "id": "lowtide-brewing-taproom-tank-hall-terminal",
-    "title": "Lowtide Brewing — Taproom Terminal, 3D Tank Hall and Table Booking",
-    "category": "hospitality",
-    "stack": "vite-ts-three",
-    "score": 8,
-    "preview": "t/lowtide-brewing-taproom-tank-hall-terminal/index.html"
-  },
-  {
     "id": "forgeline-structural-engineers-load-path-studio",
     "title": "Forgeline Structural — Load-Path Studio",
     "category": "professional-services",
