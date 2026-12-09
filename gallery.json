@@ -1,13 +1,5 @@
 [
   {
-    "id": "forgeline-structural-engineers-load-path-studio",
-    "title": "Forgeline Structural — Load-Path Studio",
-    "category": "professional-services",
-    "stack": "vite-react-three",
-    "score": 8,
-    "preview": "t/forgeline-structural-engineers-load-path-studio/index.html"
-  },
-  {
     "id": "pipkin-and-fig-sticker-sheet-illustration-portfolio",
     "title": "Pipkin & Fig — Sticker-Sheet Portfolio for an Illustrator and Motion Designer",
     "category": "portfolio",
