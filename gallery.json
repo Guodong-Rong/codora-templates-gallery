@@ -1,13 +1,5 @@
 [
   {
-    "id": "pipkin-and-fig-sticker-sheet-illustration-portfolio",
-    "title": "Pipkin & Fig — Sticker-Sheet Portfolio for an Illustrator and Motion Designer",
-    "category": "portfolio",
-    "stack": "vite-react-tailwind",
-    "score": 8,
-    "preview": "t/pipkin-and-fig-sticker-sheet-illustration-portfolio/index.html"
-  },
-  {
     "id": "quillfold-independent-newsletter-publishing-saas",
     "title": "Quillfold — Publishing Platform for Independent Newsletter Writers",
     "category": "saas",
