@@ -1,13 +1,5 @@
 [
   {
-    "id": "quillfold-independent-newsletter-publishing-saas",
-    "title": "Quillfold — Publishing Platform for Independent Newsletter Writers",
-    "category": "saas",
-    "stack": "vite-ts-gsap",
-    "score": 8,
-    "preview": "t/quillfold-independent-newsletter-publishing-saas/index.html"
-  },
-  {
     "id": "cutbench-supply-cut-to-length-metal-shop",
     "title": "Cutbench Supply — Cut-to-Size Steel and Aluminium Shop with a 3D Cutting Bench",
     "category": "e-commerce",
