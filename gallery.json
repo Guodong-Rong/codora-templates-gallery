@@ -6,5 +6,13 @@
     "stack": "vite-react-tailwind",
     "score": 8,
     "preview": "t/fernlot-garden-studio-planting-palette-and-seasonal-care/index.html"
+  },
+  {
+    "id": "pennant-dunmore-conveyancing-carbon-copy-settlement-slip",
+    "title": "Pennant & Dunmore Conveyancing — Carbon-Copy Settlement Slip & Fixed-Fee Quote",
+    "category": "professional-services",
+    "stack": "static-html",
+    "score": 8,
+    "preview": "t/pennant-dunmore-conveyancing-carbon-copy-settlement-slip/index.html"
   }
 ]
