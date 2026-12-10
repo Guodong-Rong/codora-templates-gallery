@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "fernlot-garden-studio-planting-palette-and-seasonal-care",
+    "title": "Fernlot Garden Studio — Planting Palette and Seasonal Care",
+    "category": "small-business",
+    "stack": "vite-react-tailwind",
+    "score": 8,
+    "preview": "t/fernlot-garden-studio-planting-palette-and-seasonal-care/index.html"
+  }
+]
